@@ -1,0 +1,10 @@
+2024001;Ana Paula Ferreira;18.50
+2024002;Bruno Miguel Santos;12.75
+2024003;Carlos Eduardo Lima;15.00
+2024004;Diana Rosa Oliveira;19.00
+2024005;Eduardo Jose Neto;9.50
+2024006;Fatima Beatriz Costa;14.25
+2024007;Gabriel Antonio Silva;17.80
+2024008;Helena Maria Gomes;11.00
+2024009;Ivan Pedro Marques;16.50
+2024010;Julia Carla Mendes;8.00
